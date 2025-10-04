@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>শুভ দুর্গাপূজা | Durga Puja Greetings</title>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Kalam:wght@700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Hind Siliguri', sans-serif;
+    }
+    
+    body {
+      background: linear-gradient(135deg, #8b0000 0%, #b71c1c 50%, #d32f2f 100%);
+      color: #fff;
+      min-height: 100vh;
+      text-align: center;
+      padding: 20px;
+      position: relative;
+      overflow-x: hidden;
+    }
+    
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: 
+        url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100"><path fill="%23ffd700" opacity="0.1" d="M30,50 C30,30 70,30 70,50 C70,70 30,70 30,50 Z M50,30 C70,30 70,70 50,70 C30,70 30,30 50,30 Z"/></svg>'),
+        radial-gradient(circle at 20% 80%, rgba(255,215,0,0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255,215,0,0.1) 0%, transparent 50%);
+      pointer-events: none;
+      z-index: -1;
+    }
+    
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    
+    .header {
+      margin: 20px 0 30px;
+      position: relative;
+    }
+    
+    .header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+      color: #ffd700;
+      position: relative;
+      display: inline-block;
+      font-family: 'Kalam', cursive;
+    }
+    
+    .header h1::before, .header h1::after {
+      content: "❁";
+      margin: 0 15px;
+      color: #ffd700;
+      font-size: 2rem;
+    }
+    
+    .subtitle {
+      font-size: 1.3rem;
+      opacity: 0.9;
+      max-width: 600px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+    
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 20px;
+      padding: 30px;
+      margin: 20px auto;
+      max-width: 600px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      border: 1px solid rgba(255, 215, 0, 0.3);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 5px;
+      background: linear-gradient(90deg, #ffd700, #ff6b00, #ffd700);
+    }
+    
+    .image-container {
+      margin: 20px 0;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+      border: 3px solid #ffd700;
+      position: relative;
+      min-height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    
+    .durga-image {
+      width: 100%;
+      max-width: 400px;
+      height: auto;
+      display: block;
+      margin: 0 auto;
+    }
+    
+    .shiuli-flower {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path fill="%23FFFFFF" d="M50,10 C55,10 60,15 60,20 C60,25 55,30 50,30 C45,30 40,25 40,20 C40,15 45,10 50,10 Z M50,35 L55,50 L45,50 Z"/></svg>');
+      opacity: 0.7;
+      animation: fall linear infinite;
+      z-index: 1;
+    }
+    
+    @keyframes fall {
+      0% {
+        transform: translateY(-100px) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(500px) rotate(360deg);
+        opacity: 0;
+      }
+    }
+    
+    #greeting {
+      margin: 25px 0;
+      padding: 20px;
+      background: rgba(255, 215, 0, 0.1);
+      border-radius: 15px;
+      border-left: 5px solid #ffd700;
+    }
+    
+    #greeting h2 {
+      font-size: 1.8rem;
+      color: #ffd700;
+      margin-bottom: 10px;
+      font-family: 'Kalam', cursive;
+    }
+    
+    #greeting p {
+      font-size: 1.2rem;
+      line-height: 1.6;
+    }
+    
+    .input-box {
+      margin: 25px 0;
+    }
+    
+    input {
+      padding: 14px 20px;
+      border-radius: 50px;
+      border: 2px solid #ffd700;
+      width: 80%;
+      max-width: 350px;
+      font-size: 1.1rem;
+      background: rgba(255, 255, 255, 0.9);
+      color: #8b0000;
+      text-align: center;
+      transition: all 0.3s ease;
+    }
+    
+    input:focus {
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(255, 215, 0, 0.5);
+      background: white;
+    }
+    
+    input::placeholder {
+      color: #888;
+    }
+    
+    button {
+      margin-top: 15px;
+      padding: 14px 30px;
+      border: none;
+      border-radius: 50px;
+      background: linear-gradient(135deg, #ffd700, #ff6b00);
+      color: #8b0000;
+      cursor: pointer;
+      font-size: 1.1rem;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(255, 107, 0, 0.4);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(255, 107, 0, 0.6);
+    }
+    
+    button:active {
+      transform: translateY(1px);
+    }
+    
+    button::after {
+      content: "";
+      position: absolute;
+      top: -10px;
+      left: -10px;
+      right: -10px;
+      bottom: -10px;
+      background: rgba(255, 255, 255, 0.1);
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+    
+    button:hover::after {
+      opacity: 1;
+    }
+    
+    #linkSection {
+      margin-top: 25px;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 15px;
+      border: 1px dashed #ffd700;
+    }
+    
+    .link-box {
+      margin: 15px 0;
+      padding: 15px;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 10px;
+      word-break: break-all;
+      color: #8b0000;
+      font-size: 1rem;
+      text-align: left;
+      border: 1px solid #ffd700;
+    }
+    
+    .share-buttons {
+      margin-top: 25px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    
+    .share-buttons a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 25px;
+      border-radius: 50px;
+      background: rgba(255, 255, 255, 0.15);
+      color: white;
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      border: 1px solid rgba(255, 215, 0, 0.5);
+      min-width: 140px;
+    }
+    
+    .share-buttons a:hover {
+      background: rgba(255, 215, 0, 0.2);
+      transform: translateY(-2px);
+      box-shadow: 0 4px 10px rgba(255, 215, 0, 0.3);
+    }
+    
+    .share-buttons a i {
+      margin-right: 8px;
+      font-size: 1.2rem;
+    }
+    
+    .whatsapp { color: #25D366; }
+    .facebook { color: #3b5998; }
+    .messenger { color: #006AFF; }
+    
+    .ad-container {
+      margin: 30px 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 60px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 10px;
+      padding: 10px;
+    }
+    
+    .footer {
+      margin-top: 30px;
+      padding: 20px;
+      font-size: 0.9rem;
+      opacity: 0.8;
+      border-top: 1px solid rgba(255, 215, 0, 0.3);
+    }
+    
+    .copyright {
+      margin-top: 10px;
+      font-size: 0.8rem;
+      color: #ffd700;
+    }
+    
+    .alpana-design {
+      position: absolute;
+      width: 150px;
+      height: 150px;
+      opacity: 0.1;
+      pointer-events: none;
+      background-size: contain;
+      background-repeat: no-repeat;
+    }
+    
+    .alpana-1 {
+      top: 5%;
+      left: 3%;
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path fill="%23FFD700" d="M10,50 Q50,10 90,50 Q50,90 10,50 Z M30,50 Q50,30 70,50 Q50,70 30,50 Z"/></svg>');
+    }
+    
+    .alpana-2 {
+      bottom: 5%;
+      right: 3%;
+      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path fill="%23FFD700" d="M20,20 L50,80 L80,20 Z M35,35 L50,60 L65,35 Z"/></svg>');
+    }
+    
+    .sound-control {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      background: rgba(255, 215, 0, 0.2);
+      border: 1px solid #ffd700;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 100;
+      transition: all 0.3s;
+    }
+    
+    .sound-control:hover {
+      background: rgba(255, 215, 0, 0.4);
+    }
+    
+    .sound-control i {
+      color: #ffd700;
+      font-size: 1.2rem;
+    }
+    
+    @media (max-width: 600px) {
+      .header h1 {
+        font-size: 2.2rem;
+      }
+      
+      .subtitle {
+        font-size: 1.1rem;
+      }
+      
+      .card {
+        padding: 20px;
+        margin: 15px auto;
+      }
+      
+      input {
+        width: 90%;
+      }
+      
+      .share-buttons {
+        flex-direction: column;
+        align-items: center;
+      }
+      
+      .share-buttons a {
+        width: 90%;
+        max-width: 250px;
+      }
+      
+      .alpana-design {
+        display: none;
+      }
+      
+      .sound-control {
+        top: 10px;
+        right: 10px;
+      }
+    }
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="alpana-design alpana-1"></div>
+  <div class="alpana-design alpana-2"></div>
+  
+  <div class="sound-control" id="soundControl">
+    <i class="fas fa-volume-up"></i>
+  </div>
+
+  <div class="container">
+    <div class="header">
+      <h1>শুভ দুর্গাপূজা</h1>
+      <p class="subtitle">মা দুর্গার কৃপায় আপনার জীবন সুখ, শান্তি ও সমৃদ্ধিতে পূর্ণ হোক</p>
+    </div>
+    
+    <div class="card">
+      <div class="image-container" id="flowerContainer">
+        <img src="Durga.gif" alt="দুর্গা প্রতিমা" class="durga-image">
+        <!-- শিউলি ফুলগুলি JavaScript দিয়ে তৈরি হবে -->
+      </div>
+      
+      <div id="greeting"></div>
+      
+      <div id="form-section">
+        <div class="input-box">
+          <input type="text" id="nameInput" placeholder="আপনার নাম লিখুন">
+        </div>
+        <button onclick="generateLink()">লিংক জেনারেট করুন</button>
+      </div>
+      
+      <div id="linkSection" style="display:none;">
+        <p>আপনার শুভেচ্ছা লিংক:</p>
+        <div class="link-box" id="generatedLink"></div>
+        <button onclick="copyLink()">📋 লিংক কপি করুন</button>
+      </div>
+      
+      <div class="share-buttons" id="shareSection" style="display:none;">
+        <a id="whatsappShare" href="#" class="whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        <a id="facebookShare" href="#" class="facebook"><i class="fab fa-facebook-f"></i> Facebook</a>
+        <a id="messengerShare" href="#" class="messenger"><i class="fab fa-facebook-messenger"></i> Messenger</a>
+      </div>
+    </div>
+
+    <!-- বিজ্ঞাপন ১ -->
+    <div class="ad-container">
+      <script type="text/javascript">
+        atOptions = {
+          'key' : 'b11e258f85ab760777b8ac809cfa9f43',
+          'format' : 'iframe',
+          'height' : 50,
+          'width' : 320,
+          'params' : {}
+        };
+      </script>
+      <script type="text/javascript" src="//www.highperformanceformat.com/b11e258f85ab760777b8ac809cfa9f43/invoke.js"></script>
+    </div>
+
+    <!-- বিজ্ঞাপন ২ -->
+    <div class="ad-container">
+      <script type="text/javascript">
+        atOptions = {
+          'key' : 'b11e258f85ab760777b8ac809cfa9f43',
+          'format' : 'iframe',
+          'height' : 50,
+          'width' : 320,
+          'params' : {}
+        };
+      </script>
+      <script type="text/javascript" src="//www.highperformanceformat.com/b11e258f85ab760777b8ac809cfa9f43/invoke.js"></script>
+    </div>
+
+    <div class="footer">
+      <p>শুভ দুর্গাপূজা | সকলের জীবনে সুখ, শান্তি ও সমৃদ্ধি কামনা করি</p>
+      <div class="copyright">© ২০২৫ Appdroid - All Rights Reserved</div>
+    </div>
+  </div>
+
+  <!-- অডিও ফাইল -->
+  <audio id="backgroundMusic" loop>
+    <source src="https://assets.mixkit.co/music/preview/mixkit-happy-times-158.mp3" type="audio/mpeg">
+  </audio>
+  
+  <audio id="clickSound">
+    <source src="https://assets.mixkit.co/sfx/preview/mixkit-select-click-1109.mp3" type="audio/mpeg">
+  </audio>
+  
+  <audio id="dhaakSound">
+    <source src="https://assets.mixkit.co/sfx/preview/mixkit-drum-bass-hit-2294.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    // অডিও এলিমেন্ট
+    const bgMusic = document.getElementById('backgroundMusic');
+    const clickSound = document.getElementById('clickSound');
+    const dhaakSound = document.getElementById('dhaakSound');
+    const soundControl = document.getElementById('soundControl');
+    
+    // সাউন্ড কন্ট্রোল
+    let isMuted = false;
+    
+    soundControl.addEventListener('click', function() {
+      isMuted = !isMuted;
+      
+      if (isMuted) {
+        bgMusic.pause();
+        soundControl.innerHTML = '<i class="fas fa-volume-mute"></i>';
+      } else {
+        bgMusic.play().catch(e => console.log("অটোপ্লে ব্লক করা হয়েছে, ইউজার ইন্টার্যাকশন প্রয়োজন"));
+        soundControl.innerHTML = '<i class="fas fa-volume-up"></i>';
+      }
+    });
+    
+    // পেজ লোড হলে মিউজিক চালু করার চেষ্টা করা
+    document.addEventListener('click', function initAudio() {
+      if (!isMuted) {
+        bgMusic.volume = 0.3;
+        bgMusic.play().catch(e => console.log("অডিও প্লে করা যায়নি"));
+        
+        // ঢাকের শব্দ
+        setTimeout(() => {
+          dhaakSound.play();
+        }, 1000);
+      }
+      document.removeEventListener('click', initAudio);
+    });
+    
+    // শিউলি ফুল তৈরি
+    function createShiuliFlowers() {
+      const container = document.getElementById('flowerContainer');
+      const flowersCount = 15;
+      
+      for (let i = 0; i < flowersCount; i++) {
+        const flower = document.createElement('div');
+        flower.className = 'shiuli-flower';
+        
+        // র্যান্ডম পজিশন
+        const left = Math.random() * 100;
+        const animationDuration = 5 + Math.random() * 5;
+        const animationDelay = Math.random() * 5;
+        
+        flower.style.left = left + '%';
+        flower.style.animationDuration = animationDuration + 's';
+        flower.style.animationDelay = animationDelay + 's';
+        
+        container.appendChild(flower);
+      }
+    }
+    
+    // যখন লিংক শেয়ার করা হয় তখন নাম দেখানো হবে
+    window.onload = function() {
+      const params = new URLSearchParams(window.location.search);
+      const name = params.get("name");
+      if(name) {
+        document.getElementById("form-section").style.display = "none";
+        document.getElementById("greeting").innerHTML = 
+          `<h2>🙏 ${name} এর পক্ষ থেকে আন্তরিক শুভেচ্ছা 🙏</h2>
+           <p>মা দুর্গার আশীর্বাদে আপনার জীবন সুখী ও সমৃদ্ধ হোক। শুভ দুর্গাপূজা!</p>`;
+           
+        // শুভেচ্ছা শব্দ
+        if (!isMuted) {
+          setTimeout(() => {
+            clickSound.play();
+          }, 500);
+        }
+      }
+      
+      // শিউলি ফুল তৈরি
+      createShiuliFlowers();
+      
+      // নিয়মিত ঢাকের শব্দ
+      if (!isMuted) {
+        setInterval(() => {
+          dhaakSound.play();
+        }, 10000); // প্রতি ১০ সেকেন্ডে
+      }
+    }
+
+    function generateLink() {
+      if (!isMuted) {
+        clickSound.play();
+      }
+      
+      const name = document.getElementById("nameInput").value.trim();
+      if(!name) {
+        alert("অনুগ্রহ করে আপনার নাম লিখুন!");
+        return;
+      }
+      const url = window.location.origin + window.location.pathname + "?name=" + encodeURIComponent(name);
+      document.getElementById("generatedLink").innerText = url;
+      document.getElementById("linkSection").style.display = "block";
+      document.getElementById("shareSection").style.display = "block";
+      
+      // শেয়ার লিংক সেট করা
+      const shareText = `শুভ দুর্গাপূজা! ${name} এর পক্ষ থেকে আপনাকে আন্তরিক শুভেচ্ছা। দেখুন: ${url}`;
+      document.getElementById("whatsappShare").href = "https://wa.me/?text=" + encodeURIComponent(shareText);
+      document.getElementById("facebookShare").href = "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(url);
+      document.getElementById("messengerShare").href = "fb-messenger://share?link=" + encodeURIComponent(url);
+    }
+
+    function copyLink() {
+      if (!isMuted) {
+        clickSound.play();
+      }
+      
+      const link = document.getElementById("generatedLink").innerText;
+      navigator.clipboard.writeText(link).then(() => {
+        alert("লিংক কপি হয়েছে!");
+      });
+    }
+  </script>
+</body>
+</html>
